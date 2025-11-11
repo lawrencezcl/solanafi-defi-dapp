@@ -1,0 +1,59 @@
+MIT License
+
+Copyright (c) 2025 Solana DeFi DApp Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+FINANCIAL SERVICES DISCLAIMER:
+
+This software is provided for educational and development purposes only. It is not
+intended to be used for actual financial transactions without proper regulatory
+compliance, security audits, and legal review. 
+
+Users of this software for production financial services must:
+
+1. Obtain necessary licenses and regulatory approvals in their jurisdiction
+2. Conduct thorough security audits and penetration testing
+3. Implement proper KYC/AML procedures
+4. Ensure compliance with local financial regulations
+5. Obtain appropriate insurance coverage
+6. Conduct legal review of terms of service and user agreements
+
+The authors and contributors disclaim any liability for financial losses,
+regulatory violations, or other damages arising from the use of this software
+in production financial services.
+
+---
+
+OPEN SOURCE COMMITMENT:
+
+This project is committed to open source development and welcomes contributions
+that further financial inclusion globally. We believe in transparent, accessible
+financial services for all.
+
+By contributing to this project, contributors agree to:
+- Follow the code of conduct
+- Maintain high security and privacy standards
+- Consider the global impact of their contributions
+- Support the mission of financial inclusion
+
+For questions about licensing or contributions, please open an issue or
+contact the maintainers.
